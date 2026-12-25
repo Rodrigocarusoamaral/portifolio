@@ -16,7 +16,7 @@ if (!calm.matches && !navigator.connection?.saveData) import('./court.js').then(
 }).catch(() => {}); // no WebGL: the still stays
 
 // Experience: the ball moves up the court with the role being read
-const roles = [...document.querySelectorAll('#roles li')], spots = [[78, 229], [34, 192], [72, 131]], dot = $('#dot');
+const roles = [...document.querySelectorAll('#roles li')], spots = [[78, 229], [45, 206], [80, 177], [45, 131]], dot = $('#dot');
 const follow = () => {
   let i = 0; roles.forEach((r, k) => { if (r.getBoundingClientRect().top < innerHeight * .55) i = k; });
   dot.style.transform = `translate(${spots[i][0]}px,${spots[i][1]}px)`;
